@@ -12,8 +12,6 @@
 
 DevOps Engineer in Ho Chi Minh City with 2+ years of experience building and running cloud infrastructure for production products. I design multi-environment AWS and GCP stacks as code, automate delivery, and cut cloud cost without breaking uptime.
 
-Open to remote DevOps roles.
-
 ## What I work on
 
 - **Infrastructure as code:** multi-environment AWS stacks and reusable GCP modules in Terraform, with Ansible for server configuration
