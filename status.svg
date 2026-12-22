@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 520" width="840" height="520" role="img" aria-labelledby="t d">
+<title id="t">Vo Cu Khoi, DevOps Engineer: status page</title>
+<desc id="d">All production systems operational. AWS infrastructure, GCP infrastructure, GitLab CI/CD, monitoring and on-call are operational. Sleep schedule is degraded.</desc>
+<style>
+svg{--bg:#fff;--line:#d1d9e0;--fg:#1f2328;--mut:#59636e;--ok:#1a7f37;--bar:#2da44e;--warn:#9a6700;--wbar:#d4a72c;--banner:#1a7f37}
+@media (prefers-color-scheme:dark){svg{--bg:#0d1117;--line:#3d444d;--fg:#f0f6fc;--mut:#9198a1;--ok:#3fb950;--bar:#2ea043;--warn:#d29922;--wbar:#bb8009;--banner:#196c2e}}
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:var(--fg)}
+.m{fill:var(--mut);font-size:14px}.n{font-size:17px;font-weight:600}.s{font-size:15px;font-weight:600}
+.b{transform-box:fill-box;transform-origin:bottom;animation:g .5s ease-out backwards}
+.p{transform-box:fill-box;transform-origin:center;animation:p 2.4s ease-out infinite}
+@keyframes g{from{transform:scaleY(0)}}
+@keyframes p{from{transform:scale(1);opacity:.6}to{transform:scale(2.6);opacity:0}}
+@media (prefers-reduced-motion:reduce){.b,.p{animation:none}.p{opacity:0}}
+</style>
+<rect x=".5" y=".5" width="839" height="519" rx="12" style="fill:var(--bg);stroke:var(--line)"/>
+<text x="28" y="50" style="font-size:28px;font-weight:700">Vo Cu Khoi</text>
+<text x="812" y="40" text-anchor="end" class="s">DevOps Engineer</text>
+<text x="812" y="61" text-anchor="end" class="m">Ho Chi Minh City, Vietnam</text>
+<rect x="28" y="84" width="784" height="58" rx="8" style="fill:var(--banner)"/>
+<circle class="p" cx="56" cy="113" r="7" fill="#fff"/><circle cx="56" cy="113" r="7" fill="#fff"/>
+<text x="80" y="120" style="font-size:20px;font-weight:600;fill:#fff">All production systems operational</text>
+<text x="28" y="194" class="n">AWS infrastructure</text><text x="28" y="215" class="m">Terraform, Ansible</text>
+<rect class="b" x="290" y="182" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.00s"/>
+<rect class="b" x="303" y="182" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.02s"/>
+<rect class="b" x="316" y="182" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.04s"/>
+<rect class="b" x="329" y="182" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.06s"/>
+<rect class="b" x="342" y="182" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.08s"/>
+<rect class="b" x="355" y="182" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.10s"/>
+<rect class="b" x="368" y="182" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.12s"/>
+<rect class="b" x="381" y="182" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.14s"/>
+<rect class="b" x="394" y="182" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.16s"/>
+<rect class="b" x="407" y="182" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.18s"/>
+<rect class="b" x="420" y="182" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.20s"/>
+<rect class="b" x="433" y="182" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.22s"/>
+<rect class="b" x="446" y="182" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.24s"/>
+<rect class="b" x="459" y="182" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.26s"/>
+<rect class="b" x="472" y="182" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.28s"/>
+<rect class="b" x="485" y="182" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.30s"/>
+<rect class="b" x="498" y="182" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.32s"/>
+<rect class="b" x="511" y="182" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.34s"/>
+<rect class="b" x="524" y="182" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.36s"/>
+<rect class="b" x="537" y="182" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.38s"/>
+<rect class="b" x="550" y="182" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.40s"/>
+<rect class="b" x="563" y="182" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.42s"/>
+<rect class="b" x="576" y="182" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.44s"/>
+<rect class="b" x="589" y="182" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.46s"/>
+<rect class="b" x="602" y="182" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.48s"/>
+<rect class="b" x="615" y="182" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.50s"/>
+<rect class="b" x="628" y="182" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.52s"/>
+<rect class="b" x="641" y="182" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.54s"/>
+<rect class="b" x="654" y="182" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.56s"/>
+<rect class="b" x="667" y="182" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.58s"/>
+<text x="812" y="205" text-anchor="end" class="s" style="fill:var(--ok)">Operational</text>
+<path d="M28 233H812" style="stroke:var(--line)"/>
+<text x="28" y="260" class="n">GCP infrastructure</text><text x="28" y="281" class="m">Reusable Terraform modules</text>
+<rect class="b" x="290" y="248" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.12s"/>
+<rect class="b" x="303" y="248" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.14s"/>
+<rect class="b" x="316" y="248" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.16s"/>
+<rect class="b" x="329" y="248" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.18s"/>
+<rect class="b" x="342" y="248" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.20s"/>
+<rect class="b" x="355" y="248" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.22s"/>
+<rect class="b" x="368" y="248" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.24s"/>
+<rect class="b" x="381" y="248" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.26s"/>
+<rect class="b" x="394" y="248" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.28s"/>
+<rect class="b" x="407" y="248" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.30s"/>
+<rect class="b" x="420" y="248" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.32s"/>
+<rect class="b" x="433" y="248" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.34s"/>
+<rect class="b" x="446" y="248" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.36s"/>
+<rect class="b" x="459" y="248" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.38s"/>
+<rect class="b" x="472" y="248" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.40s"/>
+<rect class="b" x="485" y="248" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.42s"/>
+<rect class="b" x="498" y="248" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.44s"/>
+<rect class="b" x="511" y="248" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.46s"/>
+<rect class="b" x="524" y="248" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.48s"/>
+<rect class="b" x="537" y="248" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.50s"/>
+<rect class="b" x="550" y="248" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.52s"/>
+<rect class="b" x="563" y="248" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.54s"/>
+<rect class="b" x="576" y="248" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.56s"/>
+<rect class="b" x="589" y="248" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.58s"/>
+<rect class="b" x="602" y="248" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.60s"/>
+<rect class="b" x="615" y="248" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.62s"/>
+<rect class="b" x="628" y="248" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.64s"/>
+<rect class="b" x="641" y="248" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.66s"/>
+<rect class="b" x="654" y="248" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.68s"/>
+<rect class="b" x="667" y="248" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.70s"/>
+<text x="812" y="271" text-anchor="end" class="s" style="fill:var(--ok)">Operational</text>
+<path d="M28 299H812" style="stroke:var(--line)"/>
+<text x="28" y="326" class="n">GitLab CI/CD</text><text x="28" y="347" class="m">OIDC deploy roles, Docker</text>
+<rect class="b" x="290" y="314" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.24s"/>
+<rect class="b" x="303" y="314" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.26s"/>
+<rect class="b" x="316" y="314" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.28s"/>
+<rect class="b" x="329" y="314" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.30s"/>
+<rect class="b" x="342" y="314" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.32s"/>
+<rect class="b" x="355" y="314" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.34s"/>
+<rect class="b" x="368" y="314" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.36s"/>
+<rect class="b" x="381" y="314" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.38s"/>
+<rect class="b" x="394" y="314" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.40s"/>
+<rect class="b" x="407" y="314" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.42s"/>
+<rect class="b" x="420" y="314" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.44s"/>
+<rect class="b" x="433" y="314" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.46s"/>
+<rect class="b" x="446" y="314" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.48s"/>
+<rect class="b" x="459" y="314" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.50s"/>
+<rect class="b" x="472" y="314" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.52s"/>
+<rect class="b" x="485" y="314" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.54s"/>
+<rect class="b" x="498" y="314" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.56s"/>
+<rect class="b" x="511" y="314" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.58s"/>
+<rect class="b" x="524" y="314" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.60s"/>
+<rect class="b" x="537" y="314" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.62s"/>
+<rect class="b" x="550" y="314" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.64s"/>
+<rect class="b" x="563" y="314" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.66s"/>
+<rect class="b" x="576" y="314" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.68s"/>
+<rect class="b" x="589" y="314" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.70s"/>
+<rect class="b" x="602" y="314" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.72s"/>
+<rect class="b" x="615" y="314" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.74s"/>
+<rect class="b" x="628" y="314" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.76s"/>
+<rect class="b" x="641" y="314" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.78s"/>
+<rect class="b" x="654" y="314" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.80s"/>
+<rect class="b" x="667" y="314" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.82s"/>
+<text x="812" y="337" text-anchor="end" class="s" style="fill:var(--ok)">Operational</text>
+<path d="M28 365H812" style="stroke:var(--line)"/>
+<text x="28" y="392" class="n">Monitoring and on-call</text><text x="28" y="413" class="m">Grafana, Linux, Nginx</text>
+<rect class="b" x="290" y="380" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.36s"/>
+<rect class="b" x="303" y="380" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.38s"/>
+<rect class="b" x="316" y="380" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.40s"/>
+<rect class="b" x="329" y="380" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.42s"/>
+<rect class="b" x="342" y="380" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.44s"/>
+<rect class="b" x="355" y="380" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.46s"/>
+<rect class="b" x="368" y="380" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.48s"/>
+<rect class="b" x="381" y="380" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.50s"/>
+<rect class="b" x="394" y="380" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.52s"/>
+<rect class="b" x="407" y="380" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.54s"/>
+<rect class="b" x="420" y="380" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.56s"/>
+<rect class="b" x="433" y="380" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.58s"/>
+<rect class="b" x="446" y="380" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.60s"/>
+<rect class="b" x="459" y="380" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.62s"/>
+<rect class="b" x="472" y="380" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.64s"/>
+<rect class="b" x="485" y="380" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.66s"/>
+<rect class="b" x="498" y="380" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.68s"/>
+<rect class="b" x="511" y="380" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.70s"/>
+<rect class="b" x="524" y="380" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.72s"/>
+<rect class="b" x="537" y="380" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.74s"/>
+<rect class="b" x="550" y="380" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.76s"/>
+<rect class="b" x="563" y="380" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.78s"/>
+<rect class="b" x="576" y="380" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.80s"/>
+<rect class="b" x="589" y="380" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.82s"/>
+<rect class="b" x="602" y="380" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.84s"/>
+<rect class="b" x="615" y="380" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.86s"/>
+<rect class="b" x="628" y="380" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.88s"/>
+<rect class="b" x="641" y="380" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.90s"/>
+<rect class="b" x="654" y="380" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.92s"/>
+<rect class="b" x="667" y="380" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.94s"/>
+<text x="812" y="403" text-anchor="end" class="s" style="fill:var(--ok)">Operational</text>
+<path d="M28 431H812" style="stroke:var(--line)"/>
+<text x="28" y="458" class="n">Sleep schedule</text><text x="28" y="479" class="m">Known issue, no ETA</text>
+<rect class="b" x="290" y="446" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.48s"/>
+<rect class="b" x="303" y="446" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.50s"/>
+<rect class="b" x="316" y="446" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.52s"/>
+<rect class="b" x="329" y="464" width="8" height="16" rx="2" style="fill:var(--wbar);animation-delay:0.54s"/>
+<rect class="b" x="342" y="446" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.56s"/>
+<rect class="b" x="355" y="446" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.58s"/>
+<rect class="b" x="368" y="464" width="8" height="16" rx="2" style="fill:var(--wbar);animation-delay:0.60s"/>
+<rect class="b" x="381" y="464" width="8" height="16" rx="2" style="fill:var(--wbar);animation-delay:0.62s"/>
+<rect class="b" x="394" y="446" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.64s"/>
+<rect class="b" x="407" y="446" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.66s"/>
+<rect class="b" x="420" y="464" width="8" height="16" rx="2" style="fill:var(--wbar);animation-delay:0.68s"/>
+<rect class="b" x="433" y="446" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.70s"/>
+<rect class="b" x="446" y="446" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.72s"/>
+<rect class="b" x="459" y="464" width="8" height="16" rx="2" style="fill:var(--wbar);animation-delay:0.74s"/>
+<rect class="b" x="472" y="464" width="8" height="16" rx="2" style="fill:var(--wbar);animation-delay:0.76s"/>
+<rect class="b" x="485" y="446" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.78s"/>
+<rect class="b" x="498" y="464" width="8" height="16" rx="2" style="fill:var(--wbar);animation-delay:0.80s"/>
+<rect class="b" x="511" y="446" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.82s"/>
+<rect class="b" x="524" y="446" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.84s"/>
+<rect class="b" x="537" y="446" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.86s"/>
+<rect class="b" x="550" y="464" width="8" height="16" rx="2" style="fill:var(--wbar);animation-delay:0.88s"/>
+<rect class="b" x="563" y="464" width="8" height="16" rx="2" style="fill:var(--wbar);animation-delay:0.90s"/>
+<rect class="b" x="576" y="446" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.92s"/>
+<rect class="b" x="589" y="446" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.94s"/>
+<rect class="b" x="602" y="464" width="8" height="16" rx="2" style="fill:var(--wbar);animation-delay:0.96s"/>
+<rect class="b" x="615" y="446" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:0.98s"/>
+<rect class="b" x="628" y="446" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:1.00s"/>
+<rect class="b" x="641" y="464" width="8" height="16" rx="2" style="fill:var(--wbar);animation-delay:1.02s"/>
+<rect class="b" x="654" y="446" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:1.04s"/>
+<rect class="b" x="667" y="446" width="8" height="34" rx="2" style="fill:var(--bar);animation-delay:1.06s"/>
+<text x="812" y="469" text-anchor="end" class="s" style="fill:var(--warn)">Degraded</text>
+</svg>
